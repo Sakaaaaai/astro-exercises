@@ -1,0 +1,40 @@
+---
+// TODO 1: getStaticPaths 関数を完成させてください
+//
+// この関数は Astro に「どのページを生成するか」を伝えます。
+// 必ず export してください。
+
+export async function getStaticPaths() {
+  // 以下の3件の記事データがあります（変更不要）
+  const posts = [
+    { slug: "first-post",  title: "最初の投稿",  content: "これは最初の記事です。Astroはとても便利なフレームワークです。" },
+    { slug: "second-post", title: "2番目の投稿", content: "これは2番目の記事です。コンポーネントを使うとUIを再利用できます。" },
+    { slug: "third-post",  title: "3番目の投稿", content: "これは3番目の記事です。動的ルーティングで複数ページを自動生成できます。" },
+  ];
+
+  // TODO: posts 配列を変換して返してください
+  // 各要素を { params: { slug: post.slug }, props: { post } } の形にします
+  // ヒント: posts.map((post) => ({ ... })) を使う
+  return []; // ← この行を書き換える
+}
+
+// TODO 2: Astro.props から post を取り出してください
+// 書き方: const { ??? } = Astro.props;
+
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- TODO 3: <title> に post.title を表示してください -->
+    <title>記事ページ</title>
+  </head>
+  <body>
+    <a href="/">← 一覧に戻る</a>
+
+    <!-- TODO 4: post.title を <h1> タグで表示してください -->
+
+    <!-- TODO 5: post.content を <p> タグで表示してください -->
+
+  </body>
+</html>

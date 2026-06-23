@@ -1,0 +1,32 @@
+---
+// TODO 1: Astro.props から frontmatter を取り出してください
+//
+// Markdownのレイアウトでは Astro.props.frontmatter に
+// .md ファイルの frontmatter データが入っています
+//
+// 書き方: const { frontmatter } = Astro.props;
+
+
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!-- TODO 2: <title> タグに frontmatter.title を表示してください -->
+    <title></title>
+  </head>
+  <body>
+    <a href="/">← 一覧に戻る</a>
+
+    <!-- TODO 3: frontmatter.title を <h1> で表示してください -->
+
+    <!-- TODO 4: frontmatter.date を使って「投稿日: 〇〇」と <p> で表示してください -->
+
+    <hr />
+
+    <!-- TODO 5: Markdownの本文を差し込む <slot /> を書いてください -->
+    <!-- <slot /> がないと記事の本文が表示されません -->
+
+  </body>
+</html>

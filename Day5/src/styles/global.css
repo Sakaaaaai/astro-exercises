@@ -1,0 +1,23 @@
+/* TODO 1: CSS変数（カスタムプロパティ）を定義してください */
+/*
+  :root の中に以下の変数を定義します:
+    --color-primary: サイトのメインカラー（例: #3b82f6）
+    --color-text:    本文の文字色（例: #1a1a1a）
+    --spacing-base:  基本の余白（例: 1rem）
+
+  書き方:
+  :root {
+    --変数名: 値;
+  }
+*/
+
+
+/* TODO 2: body の基本スタイルを設定してください */
+/*
+  以下を設定します:
+    font-family: sans-serif（ゴシック体）
+    margin: 0
+    padding: 0
+
+  CSS変数を使う場合: color: var(--color-text);
+*/

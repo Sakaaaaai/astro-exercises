@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="スタイル演習">
+  <h1>スタイル演習</h1>
+
+  <div class="card">
+    <h2>スコープ付きCSS</h2>
+    <p>このスタイルはこのページだけに効きます。</p>
+  </div>
+
+  <div class="card">
+    <h2>グローバルCSS</h2>
+    <p>global.css のスタイルはサイト全体に効きます。</p>
+  </div>
+</BaseLayout>
+
+<!-- TODO: <style> タグを追加して .card にスタイルを付けてください -->
+<!--
+  以下を参考に書いてみましょう:
+  <style>
+    h1 {
+      color: var(--color-primary);
+    }
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+-->

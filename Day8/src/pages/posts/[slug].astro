@@ -1,0 +1,30 @@
+---
+// TODO 1: posts データをインポートしてください
+// import { posts } from '../../data/posts.js';
+// ※ このファイルは posts/ フォルダにあるので ../ が1つ多くなります
+
+// TODO 2: getStaticPaths を完成させてください
+export async function getStaticPaths() {
+  // posts をインポートしてから使ってください
+
+  // TODO: posts.map で { params: { slug }, props: { post } } の形に変換して返す
+  return [];
+}
+
+// TODO 3: Astro.props から post を取り出してください
+// const { post } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- TODO 4: <title> に post.title を表示してください -->
+    <title>記事</title>
+  </head>
+  <body>
+    <a href="/">← 一覧に戻る</a>
+
+    <!-- TODO 5: post.title・post.date・post.content を表示してください -->
+
+  </body>
+</html>

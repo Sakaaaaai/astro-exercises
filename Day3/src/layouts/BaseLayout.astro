@@ -1,0 +1,37 @@
+---
+// TODO 1: Astro.props から title を取り出してください
+//   このレイアウトは title（文字列）を Props として受け取ります
+//
+//   書き方: const { プロパティ名 } = Astro.props;
+
+
+---
+
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!-- TODO 2: <title> タグに title の値を表示してください -->
+    <!-- 書き方: <title>{title}</title> -->
+    <title></title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="/">ホーム</a>
+        <!-- TODO 3: /about へのリンクを「概要」という文字で追加してください -->
+        <!-- 書き方: <a href="/about">概要</a> -->
+      </nav>
+    </header>
+
+    <main>
+      <!-- TODO 4: ここにページのコンテンツを差し込むために <slot /> を書いてください -->
+      <!-- <slot /> がないとページに書いた内容が表示されません -->
+    </main>
+
+    <footer>
+      <!-- TODO 5: フッターに「© 2026 Astro Blog」と表示してください -->
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+---
+// TODO 1: グローバルCSSをインポートしてください
+// 書き方: import '../styles/global.css';
+// ※ フロントマター（--- の中）に書きます
+
+const { title } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <span>My Astro Blog</span>
+        <a href="/">ホーム</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>© 2026 My Blog</p>
+    </footer>
+  </body>
+</html>
+
+<!-- TODO 2: <style> タグを追加して header にスタイルを付けてください -->
+<!--
+  最低限これだけ書いてみましょう:
+  <style>
+    header {
+      background-color: var(--color-primary);  ← CSS変数を使う
+      padding: 1rem 2rem;
+    }
+    header a, header span {
+      color: white;
+      text-decoration: none;
+    }
+    main {
+      padding: 2rem;
+    }
+  </style>
+-->

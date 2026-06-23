@@ -1,0 +1,42 @@
+---
+// 記事データ（変更不要）
+const posts = [
+  { id: 1, title: "Astroを始めよう",   category: "チュートリアル", isNew: true },
+  { id: 2, title: "コンポーネント入門", category: "チュートリアル", isNew: false },
+  { id: 3, title: "動的ルーティング",   category: "応用",           isNew: true },
+  { id: 4, title: "スタイルの付け方",   category: "応用",           isNew: false },
+];
+
+// TODO 1: category が「チュートリアル」の記事だけを取り出してください
+// ヒント: posts.filter((post) => post.category === "チュートリアル")
+const tutorials = []; // ← ここを書き換える
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>テンプレート構文演習</title>
+  </head>
+  <body>
+    <h1>全記事一覧</h1>
+    <ul>
+      {/* TODO 2: posts を map で繰り返し表示してください */}
+      {/* 各 <li> に post.title を表示し、isNew が true の場合だけ [NEW] を表示する */}
+      {/*
+        書き方の例:
+        {posts.map((post) => (
+          <li>
+            {post.title}
+            {post.isNew && <span> [NEW]</span>}
+          </li>
+        ))}
+      */}
+    </ul>
+
+    <h2>チュートリアル記事</h2>
+    {/* TODO 3: tutorials の件数が0より大きければ一覧を、0件なら「データがありません」を表示する */}
+    {/* ヒント: 三項演算子 tutorials.length > 0 ? ... : ... */}
+
+  </body>
+</html>

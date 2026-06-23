@@ -1,0 +1,56 @@
+---
+// TODO 1: NavLink コンポーネントをインポートしてください
+// import NavLink from '../components/NavLink.astro';
+
+const { title } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <!-- TODO 2: <a> タグの代わりに NavLink コンポーネントを使ってください -->
+        <!--
+          書き方: <NavLink href="/" label="ホーム" />
+          「ホーム」と「概要（/about）」の2つを追加する
+        -->
+        <a href="/">ホーム</a>
+        <a href="/about">概要</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>© 2026 My Blog</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  header {
+    background-color: #3b82f6;
+    padding: 1rem 2rem;
+  }
+  nav {
+    display: flex;
+    gap: 1.5rem;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+  }
+  main {
+    padding: 2rem;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid #eee;
+  }
+</style>

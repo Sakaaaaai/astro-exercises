@@ -1,0 +1,36 @@
+---
+const { title } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="/">ホーム</a>
+        <a href="/about">概要</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>© 2026 Astro Blog</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  header {
+    background-color: #1a1a2e;
+    padding: 1rem;
+  }
+  header a {
+    color: white;
+    margin-right: 1rem;
+    text-decoration: none;
+  }
+</style>

@@ -1,0 +1,19 @@
+---
+const { href, label } = Astro.props;
+const currentPath = Astro.url.pathname;
+const isActive = currentPath === href;
+---
+
+<a href={href} class={isActive ? "active" : ""}>{label}</a>
+
+<style>
+  a {
+    color: white;
+    text-decoration: none;
+    padding: 0.25rem 0;
+  }
+  .active {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+  }
+</style>

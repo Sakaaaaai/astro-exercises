@@ -1,0 +1,32 @@
+---
+const { title, date, slug } = Astro.props;
+---
+
+<div class="card">
+  <h2>{title}</h2>
+  <p class="date">{date}</p>
+  <a href={`/posts/${slug}`}>詳しく読む →</a>
+</div>
+
+<style>
+  .card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: box-shadow 0.2s;
+  }
+  .card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  h2 {
+    margin: 0 0 0.5rem;
+  }
+  .date {
+    color: #666;
+    font-size: 0.9rem;
+  }
+  a {
+    color: var(--color-primary);
+  }
+</style>

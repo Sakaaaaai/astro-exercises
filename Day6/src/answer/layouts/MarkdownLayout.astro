@@ -1,0 +1,17 @@
+---
+const { frontmatter } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{frontmatter.title}</title>
+  </head>
+  <body>
+    <a href="/">← 一覧に戻る</a>
+    <h1>{frontmatter.title}</h1>
+    <p>投稿日: {frontmatter.date}</p>
+    <hr />
+    <slot />
+  </body>
+</html>

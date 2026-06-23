@@ -1,0 +1,27 @@
+---
+export async function getStaticPaths() {
+  const posts = [
+    { slug: "first-post",  title: "最初の投稿",  content: "これは最初の記事です。" },
+    { slug: "second-post", title: "2番目の投稿", content: "これは2番目の記事です。" },
+    { slug: "third-post",  title: "3番目の投稿", content: "これは3番目の記事です。" },
+  ];
+
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{post.title}</title>
+  </head>
+  <body>
+    <h1>{post.title}</h1>
+    <p>{post.content}</p>
+  </body>
+</html>

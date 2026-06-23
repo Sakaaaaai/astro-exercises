@@ -1,0 +1,25 @@
+---
+import { posts } from '../../data/posts.js';
+
+export async function getStaticPaths() {
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{post.title}</title>
+  </head>
+  <body>
+    <a href="/">← 一覧に戻る</a>
+    <h1>{post.title}</h1>
+    <p>投稿日: {post.date}</p>
+    <p>{post.content}</p>
+  </body>
+</html>

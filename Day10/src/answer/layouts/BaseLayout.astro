@@ -1,0 +1,62 @@
+---
+import '../styles/global.css';
+import NavLink from '../components/NavLink.astro';
+const { title } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="/" class="site-title">My Blog</a>
+        <div class="nav-links">
+          <NavLink href="/" label="ホーム" />
+          <NavLink href="/about" label="概要" />
+        </div>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>© 2026 My Blog</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  header {
+    background-color: var(--color-primary);
+    padding: 1rem 2rem;
+  }
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .site-title {
+    color: white;
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: bold;
+  }
+  .nav-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+  main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid #eee;
+    color: #666;
+  }
+</style>

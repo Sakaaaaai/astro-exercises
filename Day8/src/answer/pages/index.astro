@@ -1,0 +1,17 @@
+---
+import PostCard from '../components/PostCard.astro';
+import { posts } from '../data/posts.js';
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ブログ</title>
+  </head>
+  <body>
+    <h1>ブログ</h1>
+    {posts.map((post) => (
+      <PostCard title={post.title} date={post.date} slug={post.slug} />
+    ))}
+  </body>
+</html>

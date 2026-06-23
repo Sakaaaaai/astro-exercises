@@ -11,12 +11,12 @@ dist/
 .astro/
 
 # =============================================
-# スライドエクスポート
+# スライド・画像（StackBlitzには不要）
 # =============================================
-slides/slides-export/
-slides/slides-export.pdf
-**/slides-export/
-**/slides-export.pdf
+slides/
+images_intro/
+**/slides/
+**/images_intro/
 
 # =============================================
 # セキュリティ：API キーや認証情報は絶対に含めない

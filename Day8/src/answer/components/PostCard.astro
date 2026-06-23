@@ -1,0 +1,9 @@
+---
+const { title, date, slug } = Astro.props;
+---
+
+<div class="card">
+  <h2>{title}</h2>
+  <p>{date}</p>
+  <a href={`/posts/${slug}`}>詳しく読む →</a>
+</div>

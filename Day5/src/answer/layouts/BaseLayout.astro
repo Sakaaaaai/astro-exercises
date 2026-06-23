@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+const { title } = Astro.props;
+---
+
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <span>My Astro Blog</span>
+        <a href="/">ホーム</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>© 2026 My Blog</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  header {
+    background-color: var(--color-primary);
+    padding: 1rem 2rem;
+  }
+  header nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  header span, header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  main {
+    padding: 2rem;
+  }
+  footer {
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid #eee;
+  }
+</style>
